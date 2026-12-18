@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A letter for Francine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="petals" id="petals" aria-hidden="true"></div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <main class="stage">
+    <!-- Scene 1: sealed envelope -->
+    <section class="scene" id="envelopeScene">
+      <p class="to">For <span>Francine</span></p>
+      <button class="envelope" id="envelope" aria-label="Open the letter">
+        <span class="env-back"></span>
+        <span class="env-paper"></span>
+        <span class="env-front"></span>
+        <span class="env-flap"></span>
+        <span class="seal">♥</span>
+      </button>
+      <p class="hint">tap the envelope to open</p>
+    </section>
+
+    <!-- Scene 2: the letter -->
+    <section class="scene hidden" id="letterScene">
+      <article class="letter" id="letter" aria-live="polite">
+        <div class="stamp" aria-hidden="true">♥</div>
+        <div class="dots" id="dots" aria-hidden="true"></div>
+        <p class="kicker" id="kicker"></p>
+        <h1 class="title" id="title"></h1>
+        <p class="text" id="text"></p>
+        <div class="actions" id="actions"></div>
+        <p class="sign" id="sign">— someone shy 💗</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
